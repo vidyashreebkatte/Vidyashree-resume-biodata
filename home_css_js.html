@@ -1,0 +1,127 @@
+<html>
+<head>
+<title>My Personal Website</title>
+<style>
+body {
+background-color: #edf4f3;
+font-family: Arial;
+margin: 0;
+color: #254747;
+}
+.header {
+background-color: #164e4c;
+color: white;
+padding: 20px;
+text-align: center;
+}
+.nav {
+background-color: #267c77;
+padding: 15px;
+text-align: center;
+}
+.nav a {
+color: white;
+text-decoration: none;
+margin: 20px;
+font-size: 17px;
+}
+.nav a:hover {
+color: yellow;
+}
+.welcome {
+background-color: white;
+margin: 40px;
+padding: 35px;
+border: 2px solid #c5dcd9;
+border-radius: 10px;
+text-align: center;
+}
+.welcome img {
+width: 180px;
+height: 200px;
+border: 4px solid #267c77;
+border-radius: 10px;
+}
+.welcome h1 {
+color: #164e4c;
+}
+.welcome p {
+font-size: 17px;
+line-height: 1.6;
+}
+.card {
+background-color: #d9eae7;
+width: 35%;
+margin: 20px auto;
+padding: 20px;
+border-radius: 10px;
+text-align: center;
+box-shadow: 2px 2px 8px #aabfbc;
+}
+.card a {
+color: #164e4c;
+font-weight: bold;
+text-decoration: none;
+}
+.card a:hover {
+color: #c05b3c;
+}
+.footer {
+background-color: #164e4c;
+color: white;
+text-align: center;
+padding: 15px;
+margin-top: 30px;
+}
+</style>
+</head>
+<body>
+<div class="header">
+<h1>MY PERSONAL WEBSITE</h1>
+<p>A little introduction about me</p>
+</div>
+<div class="nav">
+<a href="home_css_js.html">Home</a>
+<a href="resume.html">Resume</a>
+<a href="biodata.html">Biodata</a>
+</div>
+<div class="welcome">
+<img src="myphoto.jpeg" alt="My Photo">
+<h1>Hello! I'm Vidyashree</h1>
+<p>
+Welcome to my personal website!
+I am a Computer Science Engineering student
+interested in technology, programming and learning
+new things.
+</p>
+<p>
+This website presents my educational journey,
+technical skills and personal information.
+</p>
+<p id="greeting"></p>
+</div>
+<div class="card">
+<h2>My Resume</h2>
+<p>
+Explore my educational qualifications,
+technical skills and academic projects.
+</p>
+<a href="resume.html">View My Resume</a>
+</div>
+<div class="card">
+<h2>My Biodata</h2>
+<p>
+Know more about my personal details,
+hobbies and interests.
+</p>
+<a href="biodata.html">View My Biodata</a>
+</div>
+<div class="footer">
+<p>2026 Vidyashree | Personal Website</p>
+</div>
+<script>
+document.getElementById("greeting").innerHTML =
+"Thank you for visiting my website!";
+</script>
+</body>
+</html>
